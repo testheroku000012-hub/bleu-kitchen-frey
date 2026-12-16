@@ -16,19 +16,19 @@ OILS_G = round(sum(BASE.values()) + sum(HEART.values()) + sum(TOP.values()), 1)
 TOTAL_G = round(OILS_G + ALCOHOL_G, 1)
 
 ENTRY = (
-    "Bleu kitchen perfume, 30.0g total (20% oils). Weigh on a 0.1g scale: "
+    "Bleu kitchen perfume, 30.0g total (20% oils). On a 0.1g scale: "
     "cedarwood 1.2g, sandalwood 1.0g, incense 0.5g, grapefruit 1.2g, "
     "ginger 0.6g, lemon 1.2g, mint 0.3g; perfumer's alcohol 24.0g. "
-    "Oils total 6.0g: woody base 2.7g, grapefruit-ginger heart 1.8g, "
-    "lemon-mint top 1.5g.\n"
-    "1) Put the base oils in a clean glass jar, swirl 1 minute. "
+    "Oils 6.0g: woody base 2.7g, grapefruit-ginger heart 1.8g, "
+    "lemon top with a cool mint accent 1.5g.\n"
+    "1) Base oils in a clean glass jar, swirl 1 minute. "
     "2) Add heart, then top, swirling after each. "
-    "3) Pour in the alcohol, cap, shake 30 seconds. "
-    "4) Label and date the jar; macerate 14 days in a dark cupboard, "
+    "3) Add alcohol, cap, shake 30 seconds. "
+    "4) Label/date jar; macerate 14 days in a dark cupboard, "
     "shaking 10 seconds daily the first week. "
-    "5) Cold-crash: fridge 48 hours, then pour slowly through a coffee "
-    "filter into a spray bottle; rest 2 days before wearing.\n"
-    "Patch test: one spray on the inner elbow, wait 24 hours; skip wider "
+    "5) Cold-crash: fridge 48 hours so cloudy wax settles, then pour "
+    "through a coffee filter into a spray bottle; rest 2 days.\n"
+    "Patch test: one light spray on the inner elbow, wait 24 hours; skip wider "
     "use if it itches or reddens, and keep away from eyes and flame."
 )
 
